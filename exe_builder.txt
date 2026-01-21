@@ -1,0 +1,1 @@
+pyinstaller --onefile --windowed --add-data "C:\\Program Files\\Google\\Chrome\\chromedriver-win64\\chromedriver.exe;." --add-data "logo1.png;." --hidden-import selenium PySide6 --icon icon.ico kkt_terminal_pysidegui_stable_7_7.py
